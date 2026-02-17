@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI-powered Chinese name generator that creates beautiful, meaningful Chinese names using Kimi large language model. Customize by gender, meaning, surname, length, and view rarity scores.">
+    <title>Chinese Name Generator | 中文名字生成器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 id="title">Chinese Name Generator</h1>
+            <div class="language-toggle">
+                <button id="lang-en" class="lang-btn active">EN</button>
+                <button id="lang-zh" class="lang-btn">中文</button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="workspace">
+                <div id="step-container">
+                    <div id="welcome-screen" class="step active">
+                        <div class="welcome-content">
+                            <h2 id="welcome-title">Welcome!</h2>
+                            <p id="welcome-desc">Choose a name generation method that best suits your needs.</p>
+                            <div class="options">
+                                <button class="option-btn" id="quick-btn">
+                                    <h3 id="quick-title">Quick Generate</h3>
+                                    <p id="quick-desc">Simple and fast, ask gender and meaning then generate</p>
+                                </button>
+                                <button class="option-btn" id="detail-btn">
+                                    <h3 id="detail-title">Generate in Detail</h3>
+                                    <p id="detail-desc">Customize every aspect for a perfect name</p>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="history-panel">
+                <h3 id="history-title">Generated Names</h3>
+                <div id="history-list" class="history-list"></div>
+            </aside>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
